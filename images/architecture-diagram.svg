@@ -1,0 +1,33 @@
+<svg width="780" height="280" viewBox="0 0 780 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unified API architecture diagram showing AI agents connecting through a single API layer to multiple tool categories">
+  <defs>
+    <linearGradient id="gBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="gAgent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#4b5563"/></linearGradient>
+    <marker id="arrowP" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#7c3aed"/></marker>
+    <marker id="arrowL" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#7c3aed"/></marker>
+  </defs>
+  <!-- Agents (left) -->
+  <rect x="20" y="70" width="130" height="40" rx="8" fill="url(#gAgent)"/><text x="85" y="95" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Research Agent</text>
+  <rect x="20" y="125" width="130" height="40" rx="8" fill="url(#gAgent)"/><text x="85" y="150" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Sales Agent</text>
+  <rect x="20" y="180" width="130" height="40" rx="8" fill="url(#gAgent)"/><text x="85" y="205" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Support Agent</text>
+  <!-- Arrows agents → unified API -->
+  <line x1="150" y1="90" x2="290" y2="130" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowP)"/>
+  <line x1="150" y1="145" x2="290" y2="145" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowP)"/>
+  <line x1="150" y1="200" x2="290" y2="160" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrowP)"/>
+  <!-- Unified API layer (center) -->
+  <rect x="295" y="85" width="190" height="120" rx="12" fill="url(#gBrand)" stroke="#6d28d9" stroke-width="2"/>
+  <text x="390" y="140" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Unified API</text>
+  <text x="390" y="162" text-anchor="middle" fill="rgba(255,255,255,.75)" font-size="11">Discover · Route · Execute</text>
+  <text x="390" y="182" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="10">Managed Auth &amp; Failover</text>
+  <!-- Arrows unified API → tools -->
+  <line x1="485" y1="110" x2="580" y2="50" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arrowL)"/>
+  <line x1="485" y1="130" x2="580" y2="90" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arrowL)"/>
+  <line x1="485" y1="145" x2="580" y2="145" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arrowL)"/>
+  <line x1="485" y1="160" x2="580" y2="200" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arrowL)"/>
+  <line x1="485" y1="175" x2="580" y2="240" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#arrowL)"/>
+  <!-- Tool boxes (right) -->
+  <rect x="585" y="30" width="160" height="34" rx="6" fill="#eff6ff" stroke="#bfdbfe"/><text x="665" y="52" text-anchor="middle" fill="#1e40af" font-size="12" font-weight="600">Search APIs</text>
+  <rect x="585" y="72" width="160" height="34" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/><text x="665" y="94" text-anchor="middle" fill="#065f46" font-size="12" font-weight="600">CRMs &amp; Email</text>
+  <rect x="585" y="127" width="160" height="34" rx="6" fill="#fffbeb" stroke="#fde68a"/><text x="665" y="149" text-anchor="middle" fill="#92400e" font-size="12" font-weight="600">Databases</text>
+  <rect x="585" y="182" width="160" height="34" rx="6" fill="#f5f3ff" stroke="#ddd6fe"/><text x="665" y="204" text-anchor="middle" fill="#5b21b6" font-size="12" font-weight="600">Browser Automation</text>
+  <rect x="585" y="224" width="160" height="34" rx="6" fill="#fef2f2" stroke="#fecaca"/><text x="665" y="246" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="600">MCP Servers</text>
+</svg>
